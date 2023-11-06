@@ -9,7 +9,7 @@
 
 ## Site parameters
 
-It is possible to configure certain aspects of the design though these site parameters:
+It is possible to configure certain aspects of the site design through these site parameters:
 
 ```
 ShowTagsInLists = "false"
@@ -27,7 +27,7 @@ To change your site to hide the breadcrumb navigation on all pages, just change 
   ShowBreadcrumbs = "false"
 ```
 
-Customization of individual pages are also possible. Check out [page customization](https://github.com/Friggies/Hugobility/wiki/customization).
+Customization of individual pages is also possible. Check out [page customization](https://github.com/Friggies/Hugobility/wiki/customization).
 
 ## Set up a search page
 
@@ -58,7 +58,7 @@ Update your `config.toml` to also output json:
 
 > *The responses from a search will currently always be in English.*
 
-Currenly supported languages:
+Currently supported languages:
 - English (en)
 - Dansk (da)
 - Svenska (sv)
